@@ -1,47 +1,27 @@
-# Mazhar Ayaz Sayed — Portfolio
+# Mazhar Sayed — Portfolio
 
-A responsive, static portfolio built with HTML, CSS, and JavaScript. It has no external Python or JavaScript package dependencies. The Python virtual environment is used only to run a local preview server.
+My personal portfolio website, built with HTML, CSS, and JavaScript.
 
-## Run from VS Code on Windows
+Live site: saymazhar.github.io/portfolio-website
 
-1. Open this folder in VS Code: `D:\Mazhar\PortFolio_website`.
-2. Open **Terminal → New Terminal** and use PowerShell.
-3. Create the environment once:
+## Run locally
 
-   ```powershell
-   python -m venv .venv
-   ```
-
-4. Start the site with the environment's Python:
-
-   ```powershell
-   .\.venv\Scripts\python.exe -m http.server 4173 --bind 127.0.0.1
-   ```
-
-5. Open [http://127.0.0.1:4173](http://127.0.0.1:4173). Stop the server with **Ctrl+C** in the terminal.
-
-To activate the environment first, run `.\.venv\Scripts\Activate.ps1`, then `python -m http.server 4173 --bind 127.0.0.1`. No `pip install` step is required.
-
-## Update portfolio content
-
-- Edit `content.js` to add personal projects or update skills and experience.
-- Add project artwork under `assets/` and reference its path from `content.js`.
-- The downloadable résumé is `public/resume.pdf`.
-
-## Publish to GitHub from the VS Code terminal
-
-Create an empty GitHub repository named `portfolio-website`, then connect it and push the `main` branch:
+Open this folder in VS Code. In the terminal, run:
 
 ```powershell
-git branch -M main
-git remote add origin https://github.com/<your-username>/portfolio-website.git
-git push -u origin main
+python -m http.server 4173
 ```
 
-For future updates:
+Then open `http://localhost:4173` in your browser. Press **Ctrl+C** to stop.
+
+## Make updates
+
+Edit `content.js` to update projects, skills, or experience. Save your changes, then push them from the VS Code terminal:
 
 ```powershell
 git add .
 git commit -m "Update portfolio"
 git push
 ```
+
+GitHub Pages updates the live site after the push finishes.
