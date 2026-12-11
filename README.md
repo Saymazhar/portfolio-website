@@ -4,7 +4,7 @@ My personal portfolio website, built with HTML, CSS, and JavaScript.
 
 Live site: saymazhar.github.io/portfolio-website
 
-## Run locally
+<!-- ## Run locally
 
 Open this folder in VS Code. In the terminal, run:
 
@@ -24,4 +24,4 @@ git commit -m "Update portfolio"
 git push
 ```
 
-GitHub Pages updates the live site after the push finishes.
+GitHub Pages updates the live site after the push finishes. -->
