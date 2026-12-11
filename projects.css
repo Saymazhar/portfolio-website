@@ -1,0 +1,8 @@
+.project-subsection{margin-top:46px}
+.project-subsection+.project-subsection{margin-top:72px;padding-top:45px;border-top:1px solid var(--line)}
+.project-subheading{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.project-subheading>div{display:flex;align-items:center;gap:12px}
+.project-subheading h3{margin:0;font-size:24px;letter-spacing:-.05em}
+.subheading-mark{display:grid;place-items:center;width:33px;height:33px;border-radius:50%;background:var(--lime);color:#263b20;font:9px var(--mono)}
+.project-context{max-width:700px;margin:-5px 0 22px;color:#63746a;font-size:15px;line-height:1.7}
+@media(max-width:570px){.project-subsection{margin-top:35px}.project-subsection+.project-subsection{margin-top:54px;padding-top:32px}.project-subheading h3{font-size:20px}.project-context{font-size:13px}}
